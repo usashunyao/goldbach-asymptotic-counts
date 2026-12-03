@@ -1,0 +1,23 @@
+v1.1.0 - Focused revision
+December 2, 2026
+
+This 10-page revision keeps the original main asymptotic, positivity bound,
+two-summand formula and box-average theorem. The changes are limited to
+exposition, terminology and one worked example.
+
+Changes from the original GitHub manuscript:
+- Explains the coefficient-allocation formula and why coefficient rows are
+  independent while summand columns generally depend on one another.
+- Adds a worked modulo-two example illustrating the existing local factors
+  3/4 and 1/2 for a linear target with two summands.
+- Clarifies that modular irreducibility certificates must preserve degree.
+- Makes the existing hypotheses of the primitive-to-atom comparison explicit
+  by referencing the preceding lemma.
+- Improves attribution, terminology and acknowledgment wording.
+
+All 14 original formal results and their proofs are retained; the statement
+wording change imports the existing hypotheses and does not strengthen the
+result. No stronger error estimate or broader research extension is included.
+The title-page date identifies version 1.1.0.
+
+Comparison baseline: 58ac3e23e0768cfe9909e362a1b47e9e4d9dabf7.

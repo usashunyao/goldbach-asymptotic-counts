@@ -39,7 +39,7 @@ in the Nonnegative Polynomial Semiring}
 \author{Shunyao Yan}
 % \address{Institution or affiliation, if applicable}
 \email{shunyaoyan2009@gmail.com}
-\date{Draft revised October 27, 2026}
+\date{Version 1.1.0 (focused revision), December 2, 2026}
 \subjclass[2020]{Primary 11P32; Secondary 16Y60, 11N37}
 \keywords{Polynomial semiring, multiplicative atom, Goldbach decomposition,
 singular series, primitive polynomial, uniform asymptotic counting}
@@ -76,7 +76,10 @@ studied factorization in polynomial semidomains. Liao and
 Polo~\cite{LiaoPolo} proved a two-atom Goldbach theorem for nonmonomial
 Laurent polynomials with coefficient sum greater than three, and Kaplan
 and Polo~\cite{KaplanPolo} extended this direction to more general
-Laurent polynomial and series semidomains. In an earlier unpublished work, Mittal, Pieleanu, Yan studied the asymptotic proportion of two-atom Goldbach decompositions in $\Nzero[x]$. Building on this work, we generalize the analysis to ordered decompositions into exactly $k$ multiplicative atoms for every fixed integer $k\ge2$, obtaining an explicit asymptotic formula.
+Laurent polynomial and series semidomains. In earlier unpublished work,
+Mittal, Pieleanu, and Yan studied the asymptotic proportion of two-atom
+Goldbach decompositions in $\Nzero[x]$. We extend their analysis to
+ordered decompositions into exactly $k$ atoms for every fixed $k\ge2$.
 
 Here we study an enumeration problem in the ordinary semiring
 $\Nzero[x]$. We fix both the degree of the target and the number of
@@ -112,12 +115,12 @@ put
 n=d+1,\qquad C=\gcd(c_0,\ldots,c_d),\qquad
 M=\min_{0\le i\le d}(c_i+1).
 \end{equation}
-The number of all ordered coefficientwise decompositions, without any
-atomicity condition, is
+Each coefficient $c_i$ can be split among the $k$ summands in
+$\binom{c_i+k-1}{k-1}$ ways. Choices at different degrees are independent,
+so the total number of ordered decompositions is
 \begin{equation}\label{eq:volume}
 V_k(f)=\prod_{i=0}^d\binom{c_i+k-1}{k-1}.
 \end{equation}
-Here the notation $V_k$ denotes a count, not a continuous volume.
 
 For a prime $p$, set
 \begin{equation}\label{eq:rho}
@@ -182,7 +185,8 @@ and setting
 g_j(x)=\sum_{i=0}^d A_{i,j}x^i
 \]
 gives the uniform distribution on the $V_k(f)$ decompositions in
-\eqref{eq:volume}. Rows are independent; columns generally are not.
+\eqref{eq:volume}. The rows are independent. Within each row the entries have a prescribed
+sum, so the summand columns generally depend on one another.
 
 The content of a nonzero integer polynomial is the nonnegative gcd of
 its coefficients, and we set $\cont(0)=0$. A polynomial or coefficient
@@ -292,7 +296,7 @@ Fixing the designated entry leaves a weak composition of $c-a$ into
 $k-1$ parts, which gives \eqref{eq:mass}. The binomial coefficient in
 the numerator is nonincreasing in $a$.
 
-For any nonincreasing probability mass $w$ on $\Nzero$, extended by zero
+For any nonincreasing probability mass function $w$ on $\Nzero$, extended by zero
 outside its support, the disjoint blocks
 $\{(m-1)p+1,\ldots,mp\}$ give
 \[
@@ -323,6 +327,16 @@ $\ind_{\mathbf c=0}Q^{1-k}$. Inclusion--exclusion therefore gives
 \]
 The condition $\mathbf c=0$ is exactly $p\mid C$.
 \end{proof}
+
+\begin{example}[The factor at two for a linear target]
+Take $d=1$, $k=2$ and write $u$ for the first column modulo two.
+Each of the four vectors in $\F_2^2$ determines one compatible pair
+$(u,\mathbf c-u)$. If both target coefficients are even, the two
+columns coincide, so the three nonzero choices of $u$ work. If the
+target is $2+3x$, then $\mathbf c=(0,1)$. The choices $(0,0)$ and
+$(0,1)$ give a zero column, while $(1,0)$ and $(1,1)$ work. Thus the
+local factor is $3/4$ in the first case and $1/2$ in the second.
+\end{example}
 
 For an integer $y\ge2$, write
 \begin{equation}\label{eq:cutoffs}
@@ -534,12 +548,12 @@ The polynomial
 \]
 is rationally reducible, but reduces modulo two to the irreducible
 linear polynomial $1+x$. Lemma~\ref{lem:Qreducible} uses irreducible
-reductions of degree \emph{exactly} $d$ and therefore does not make
-this erroneous inference.
+reductions of degree \emph{exactly} $d$, so a drop in degree rules
+out the certificate.
 \end{remark}
 
 \begin{proposition}[Uniform primitive-to-atom comparison]\label{prop:comparison}
-For $d\ge2$ and the choices in Lemma~\ref{lem:Qreducible},
+Under the hypotheses of Lemma~\ref{lem:Qreducible},
 \begin{equation}\label{eq:atomerror}
 \left|\frac{G_k(f)-P_k(f)}{V_k(f)}\right|
 \le2k\beta_M+k(1-\alpha_d)^\ell
@@ -761,8 +775,8 @@ fixed-$k$ limit. This gives both a uniform count for each target and
 an arithmetic explanation of the simpler average density.
 
 \section*{Acknowledgment}
-AI tools like GPT-5.5, GPT-5.6, GPT-6 assisted mathematical exploration, proof
-checking, and paper preparation.
+AI tools including GPT-5.5, GPT-5.6, and GPT-6 assisted with mathematical
+exploration, proof checking, and paper preparation.
 
 \begin{thebibliography}{9}
 

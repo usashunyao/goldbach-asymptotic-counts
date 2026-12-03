@@ -1,5 +1,9 @@
 # Asymptotic Counts of Goldbach Decompositions in the Nonnegative Polynomial Semiring
 
+**Current version: [v1.1.0 — Focused revision](https://github.com/usashunyao/goldbach-asymptotic-counts/releases/tag/v1.1.0)** (December 2, 2026).
+
+This 10-page revision preserves the original mathematical results and proofs, clarifies exposition, and adds a worked modulo-two example. See the [change list](RELEASE_NOTES_v1.1.0.txt).
+
 ## Research Paper
 
 This paper investigates the asymptotic number of ordered decompositions of nonnegative integer polynomials into multiplicative atoms.
@@ -12,7 +16,7 @@ We establish explicit Euler-product asymptotic formulas for decompositions into 
 
 ## LaTeX Source
 
-[View the LaTeX source](main.tex)
+[View the LaTeX source](main.tex) · [Download the matching TXT source](main.txt)
 
 ## Research Status
 
